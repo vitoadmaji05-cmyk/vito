@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulator Kasir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Kalkulator Kasir</h1>
+
+    <input type="number" id="harga" placeholder="Harga barang">
+    <input type="number" id="jumlah" placeholder="Jumlah beli">
+    <select id="diskon">
+        <option value="0">Tanpa Diskon</option>
+        <option value="10">Diskon 10%</option>
+        <option value="20">Diskon 20%</option>
+    </select>
+    <input type="number" id="bayar" placeholder="Uang bayar">
+
+    <button onclick="hitung()">Hitung</button>
+
+    <div id="output"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
